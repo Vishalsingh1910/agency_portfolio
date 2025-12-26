@@ -36,25 +36,25 @@ export default function ContactForm() {
     <div className="card">
       <form onSubmit={handleSubmit} className="contact-form">
         <label>
-          Name
-          <input name="name" placeholder="Your name" required />
+          Your Name
+          <input name="name" placeholder="Enter your full name" required />
         </label>
 
         <label>
-          Email
-          <input type="email" name="email" placeholder="you@company.com" required />
+          Email Address
+          <input type="email" name="email" placeholder="your.email@company.com" required />
         </label>
 
         <label>
-          Budget (optional)
-          <input name="budget" placeholder="$2k–$5k, $10k+, etc." />
+          Project Budget (optional)
+          <input name="budget" placeholder="e.g., $5k-$10k, $15k+, or discuss" />
         </label>
 
         <label>
-          Project details
+          Project Details
           <textarea
             name="message"
-            placeholder="What are you building? Any timeline or tech preferences?"
+            placeholder="Tell us about your project: What are you building? Any specific requirements, timeline, or technology preferences?"
             required
           />
         </label>
@@ -64,14 +64,14 @@ export default function ContactForm() {
           className="btn btn-primary full-width"
           disabled={status === "loading"}
         >
-          {status === "loading" ? "Sending..." : "Send message 📩"}
+          {status === "loading" ? "Sending..." : "Send Message 📩"}
         </button>
 
         {status === "success" && (
-          <p className="form-hint success">Thanks! I&apos;ll get back to you.</p>
+          <p className="form-hint success">Thank you! We'll get back to you within 24 hours.</p>
         )}
         {status === "error" && (
-          <p className="form-hint error">Something went wrong. Try again later.</p>
+          <p className="form-hint error">Something went wrong. Please try again or contact us directly.</p>
         )}
       </form>
     </div>

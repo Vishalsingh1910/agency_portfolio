@@ -1,4 +1,29 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Aja Technologies - Professional Web & Mobile Development
+
+A modern, responsive website for Aja Technologies, a professional development agency based in Vapi, Gujarat, specializing in full-stack web and mobile application development.
+
+## About Aja Technologies
+
+**Contact Information:**
+- **Company:** Aja Technologies
+- **Email:** vishalrsingh@zohomail.in
+- **Phone:** +91 90337 89778
+- **Location:** Vapi, Gujarat, India
+- **Services:** Full Stack Web Development, Mobile App Development, Backend & APIs
+
+## Services Offered
+
+- **Full Stack Web Development** - Modern, responsive web applications with React, Next.js, and TypeScript
+- **Mobile App Development** - Cross-platform mobile apps with React Native and Flutter
+- **Backend & APIs** - Secure REST APIs, authentication, and database solutions
+- **Cloud Solutions** - AWS, Firebase, and modern deployment strategies
+
+## Technology Stack
+
+- **Frontend:** React, Next.js, TypeScript, Tailwind CSS
+- **Mobile:** React Native, Flutter, Expo
+- **Backend:** Node.js, Express.js, MongoDB, PostgreSQL
+- **Cloud:** AWS, Firebase, Vercel, Digital Ocean
 
 ## Getting Started
 
@@ -10,27 +35,46 @@ npm run dev
 yarn dev
 # or
 pnpm dev
-# or
-bun dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Features
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- ✨ Modern, light and clean design
+- 📱 Fully responsive layout
+- 🎨 Smooth animations and transitions
+- 📧 Working contact form
+- 🚀 Optimized performance
+- ♿ Accessibility focused
 
-## Learn More
+## Project Structure
 
-To learn more about Next.js, take a look at the following resources:
+```
+app/
+├── api/contact/          # Contact form API endpoint
+├── components/           # React components
+│   └── ContactForm.tsx   # Contact form component
+├── globals.css          # Global styles
+├── layout.tsx           # Root layout
+└── page.tsx             # Main homepage
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Deployment
 
-## Deploy on Vercel
+The easiest way to deploy this Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme).
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+For other deployment options, check out the [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying).
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Contact
+
+For any inquiries about our development services, please reach out:
+
+- 📧 Email: vishalrsingh@zohomail.in
+- 📞 Phone: +91 90337 89778
+- 📍 Location: Vapi, Gujarat, India
+
+---
+
+Built with ❤️ using Next.js, React, and TypeScript.

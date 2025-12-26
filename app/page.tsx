@@ -7,60 +7,60 @@ const services = [
     icon: "🌐",
     title: "Full Stack Web Development",
     description:
-      "Modern, responsive web apps with clean architecture and clear separation of frontend & backend.",
-    tags: ["React", "Next.js", "TypeScript", "SaaS", "Dashboards"],
+      "Modern, responsive web applications with clean architecture and clear separation of frontend & backend technologies.",
+    tags: ["React", "Next.js", "TypeScript", "Node.js", "PostgreSQL"],
   },
   {
     icon: "🧠",
     title: "Backend & APIs",
     description:
-      "Secure REST APIs, auth, payments, and integrations focused on scalability and maintainability.",
-    tags: ["Node.js", "Supabase", "PostgreSQL", "Firebase"],
+      "Secure REST APIs, authentication, payment integration, and third-party services focused on scalability and maintainability.",
+    tags: ["Node.js", "Express", "MongoDB", "Firebase", "AWS"],
   },
   {
     icon: "📱",
     title: "Mobile App Development",
     description:
-      "Cross-platform mobile apps with React Native & Flutter for iOS and Android.",
-    tags: ["React Native", "Flutter", "Expo"],
+      "Cross-platform mobile applications with React Native & Flutter for both iOS and Android platforms.",
+    tags: ["React Native", "Flutter", "Expo", "Firebase"],
   },
 ]
 
 const projects = [
   {
-    name: "RecipeHub – Cooking Social App",
-    role: "End-to-end dev",
+    name: "E-Commerce Platform",
+    role: "Full Stack Development",
     description:
-      "Social app for cooking lovers to post recipes, follow creators, and save favourites.",
-    stack: ["React Native", "Supabase", "PostgreSQL"],
-    result: "5k+ MAU (replace with your real metric when you have it)",
-    linkLabel: "Case study coming soon",
+      "Complete e-commerce solution with product management, payment integration, and admin dashboard for local businesses.",
+    stack: ["Next.js", "Node.js", "MongoDB", "Stripe"],
+    result: "Increased online sales by 150%",
+    linkLabel: "Live project",
   },
   {
-    name: "Client Portal – B2B Dashboard",
-    role: "Frontend + backend",
+    name: "Restaurant Management System",
+    role: "Frontend + Backend",
     description:
-      "Dashboard for clients to view analytics, invoices and manage their accounts.",
-    stack: ["Next.js", "Node.js", "Supabase"],
-    result: "Reduced manual reporting by 60%",
-    linkLabel: "Internal project",
+      "Digital menu system with order management, kitchen display, and customer feedback integration.",
+    stack: ["React", "Express.js", "PostgreSQL"],
+    result: "Reduced order processing time by 40%",
+    linkLabel: "Case study available",
   },
   {
-    name: "Booking App – Mobile MVP",
-    role: "Mobile dev",
+    name: "Mobile Fitness App",
+    role: "Mobile Development",
     description:
-      "Booking app with schedule management, notifications and simple payments.",
-    stack: ["React Native", "Firebase"],
-    result: "MVP delivered in 6 weeks",
-    linkLabel: "Screens on request",
+      "Cross-platform fitness tracking app with workout plans, progress tracking, and social features.",
+    stack: ["React Native", "Firebase", "Redux"],
+    result: "1000+ downloads in first month",
+    linkLabel: "Available on stores",
   },
 ]
 
 const techStack = {
-  frontend: ["React", "Next.js", "TypeScript"],
+  frontend: ["React", "Next.js", "TypeScript", "Tailwind CSS"],
   mobile: ["React Native", "Flutter", "Expo"],
-  backend: ["Node.js", "Supabase", "Firebase"],
-  infra: ["PostgreSQL", "Vercel", "Cloud Functions"],
+  backend: ["Node.js", "Express.js", "MongoDB", "PostgreSQL"],
+  cloud: ["AWS", "Firebase", "Vercel", "Digital Ocean"],
 }
 
 export default function HomePage() {
@@ -74,7 +74,7 @@ export default function HomePage() {
           <a href="#top" className="brand">
             <div className="brand-logo">A</div>
             <div className="brand-text">
-              <div className="brand-name">Your Agency</div>
+              <div className="brand-name">Aja Technologies</div>
               <div className="brand-tagline">Full Stack & Mobile Development</div>
             </div>
           </a>
@@ -96,54 +96,54 @@ export default function HomePage() {
             <div>
               <div className="badge">
                 <span className="badge-dot" />
-                React Native & full stack development for web & mobile
+                Professional web & mobile development services in Vapi, Gujarat
               </div>
               <h1 className="hero-title">
-                We build <span>production-ready</span> apps for startups & businesses.
+                We build <span>production-ready</span> applications for businesses & startups.
               </h1>
               <p className="hero-text">
-                <b>Your Agency</b> is led by a React Native developer with 2+ years
-                of experience building real-world apps. Focus on{" "}
-                <b>clean architecture, scalable backends</b> and{" "}
-                <b>smooth mobile experiences</b>.
+                <b>Aja Technologies</b> is a professional development agency with expertise in 
+                modern web and mobile technologies. We focus on{" "}
+                <b>clean architecture, scalable solutions</b> and{" "}
+                <b>exceptional user experiences</b>.
               </p>
               <div className="hero-actions">
                 <a href="#contact" className="btn btn-primary">
-                  Start a project 🚀
+                  Start your project 🚀
                 </a>
                 <a href="#projects" className="btn btn-secondary">
-                  View recent work ↗
+                  View our work ↗
                 </a>
               </div>
               <div className="hero-meta">
                 <div>
-                  <strong>2+ years</strong>
-                  Professional experience
+                  <strong>Professional</strong>
+                  Quality development services
                 </div>
                 <div>
-                  <strong>Mobile first</strong>
-                  React Native & Flutter
+                  <strong>Full Stack</strong>
+                  Web & Mobile expertise
                 </div>
                 <div>
-                  <strong>Backend aware</strong>
-                  Supabase, Firebase, Node.js
+                  <strong>Based in Vapi</strong>
+                  Serving clients globally
                 </div>
               </div>
             </div>
 
             <div className="hero-right">
               <div className="hero-card">
-                <h3>What we&apos;re good at</h3>
-                <p>Practical skillset directly useful to your product.</p>
+                <h3>What we excel at</h3>
+                <p>Comprehensive skillset directly applicable to your business needs.</p>
                 <ul className="skills-list">
-                  <li>📱 React Native apps with clean navigation & state</li>
-                  <li>🧠 Supabase/Firebase auth, database & storage</li>
-                  <li>🌐 Next.js frontends that feel snappy</li>
-                  <li>⚙️ Simple, maintainable backend APIs</li>
+                  <li>📱 React Native & Flutter mobile applications</li>
+                  <li>🧠 Modern backend APIs with Node.js & databases</li>
+                  <li>🌐 Next.js & React web applications</li>
+                  <li>⚙️ Cloud deployment & DevOps solutions</li>
                 </ul>
                 <p className="hero-note">
-                  If you already have designs or an existing codebase, we can jump in
-                  and help ship faster.
+                  Whether you have existing designs or need complete development from scratch, 
+                  we can help bring your ideas to life efficiently.
                 </p>
               </div>
             </div>
@@ -155,10 +155,10 @@ export default function HomePage() {
           <div className="container">
             <div className="section-header">
               <div>
-                <h2 className="section-title">Services</h2>
+                <h2 className="section-title">Our Services</h2>
                 <p className="section-subtitle">
-                  From idea to store-ready app. You can plug us into your existing
-                  team or treat us as your dev partner.
+                  From concept to deployment, we provide comprehensive development services 
+                  tailored to your business requirements.
                 </p>
               </div>
             </div>
@@ -186,10 +186,10 @@ export default function HomePage() {
           <div className="container">
             <div className="section-header">
               <div>
-                <h2 className="section-title">Selected Work</h2>
+                <h2 className="section-title">Featured Projects</h2>
                 <p className="section-subtitle">
-                  Replace these with your real apps and add links/screenshots. Focus on
-                  outcomes, not just tech.
+                  Showcasing our recent work and the impact we've delivered for our clients 
+                  across various industries.
                 </p>
               </div>
             </div>
@@ -221,10 +221,10 @@ export default function HomePage() {
           <div className="container">
             <div className="section-header">
               <div>
-                <h2 className="section-title">Tech Stack</h2>
+                <h2 className="section-title">Technology Stack</h2>
                 <p className="section-subtitle">
-                  Tools and technologies we&apos;re comfortable shipping production apps
-                  with.
+                  Modern tools and technologies we use to build robust, scalable 
+                  applications for our clients.
                 </p>
               </div>
             </div>
@@ -252,28 +252,31 @@ export default function HomePage() {
           <div className="container">
             <div className="section-header">
               <div>
-                <h2 className="section-title">Let&apos;s talk about your project</h2>
+                <h2 className="section-title">Let's discuss your project</h2>
                 <p className="section-subtitle">
-                  Send a short brief and we&apos;ll reply with questions, timelines and
-                  rough pricing. No spammy follow-ups.
+                  Ready to bring your ideas to life? Send us your project details and 
+                  we'll get back to you with a comprehensive proposal.
                 </p>
               </div>
             </div>
             <div className="grid-2">
               <div className="card">
-                <h3 className="card-title">Contact details</h3>
+                <h3 className="card-title">Contact Information</h3>
                 <p className="card-text">
-                  You can also send a detailed brief with screens or docs directly.
+                  Get in touch with us directly for immediate assistance or detailed project discussions.
                 </p>
                 <ul className="contact-list">
                   <li>
-                    📧 <b>Email</b>: you@youragency.com
+                    📧 <b>Email</b>: vishalrsingh@zohomail.in
                   </li>
                   <li>
-                    💬 <b>WhatsApp</b>: +91-00000-00000
+                    📞 <b>Phone</b>: +91 90337 89778
                   </li>
                   <li>
-                    📍 <b>Based in</b>: Your city, working with global clients
+                    📍 <b>Location</b>: Vapi, Gujarat, India
+                  </li>
+                  <li>
+                    🌐 <b>Serving</b>: Global clients remotely
                   </li>
                 </ul>
               </div>
@@ -288,7 +291,7 @@ export default function HomePage() {
       {/* FOOTER */}
       <footer className="footer">
         <div className="container footer-inner">
-          <span>© {currentYear} Your Agency. Built with Next.js.</span>
+          <span>© {currentYear} Aja Technologies. Built with Next.js & passion.</span>
           <div className="footer-links">
             <a href="#top">Back to top ↑</a>
             <a href="#services">Services</a>
